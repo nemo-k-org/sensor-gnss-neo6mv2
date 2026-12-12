@@ -29,6 +29,11 @@ The Nemo-K project is not affiliated or sponsored by JLCPCB. The project does no
 
 ## Changelog
 
+2026-12-12 v4 - New DC-DC converter
+ * New DC-DC converter TI LMR36506R3RPER. This was changed to manage voltage spikes in 24V power systems.
+ * Changed symbols, footprints and 3dmodels to those imported with LCSC Manager plugin.
+
+
 2025-11-15 v3 - Revised after 1st proto
  * Changed power connector footprint to LCSC C5349550
  * Adjusted holes with GPS breakout board
