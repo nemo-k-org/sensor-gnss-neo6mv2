@@ -20,7 +20,7 @@ To build you need
 
 ## Content
 
-The repository contains schematics and PCB in KiCad 8.0 format. The footprint properties contains LCSC part numbers
+The repository contains schematics and PCB in KiCad 10.0 format. The footprint properties contains LCSC part numbers
 used by [JLCPBC.com](https://jlcpcb.com). If present, the `sensor-gnssneo6mv2/production/` contains all necessary
 files to order boards from JLCPCB. The production files can be easily re-created using
 [KiCad Fabrication Toolkit](https://github.com/bennymeg/Fabrication-Toolkit).
